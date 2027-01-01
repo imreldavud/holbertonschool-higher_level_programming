@@ -1,2 +1,2 @@
 #!/usr/bin/python3
-print(bytes(range(65, 91)).decode() + chr(10), end="")
+print(bytes(range(65, 91)).decode() + chr(10), end='')
